@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-tema="yesil">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,152 +10,205 @@
 <meta property="og:description" content="Malatya'da harita ve kadastro işleriniz: aplikasyon, röperli kroki, ifraz-tevhid, cins değişikliği.">
 <meta property="og:url" content="https://trcharita.com.tr/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2312382C'/%3E%3Cpath d='M20 6 L34 32 H6 Z' fill='none' stroke='%23E8742A' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='23' r='3' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23143428'/%3E%3Cpath d='M20 6 L34 32 H6 Z' fill='none' stroke='%23e3c47c' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='23' r='3' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F4F6F2}
-a{color:#12382C}a:hover{color:#B84A17}
+:root{--ink:#1d1a17;--mute:#5f5a52;--acc-t:#7a5a24;--gold-l:#e3c47c;--brass:linear-gradient(100deg,#8d6b30 0%,#e3c47c 32%,#b88d43 58%,#f1dba2 80%,#a27b37 100%)}
+[data-tema="yesil"]{--dark:#143428;--dark-d:#0a1d17;--dark-2:#245140;--cream:#f3efe4;--greige:#e5e2d1;--hA:#1d4a39;--hB:#102b21;--hC:#08150f}
+[data-tema="petrol"]{--dark:#12303a;--dark-d:#0b1f27;--dark-2:#1d4552;--cream:#f2eee2;--greige:#e4e2d2;--hA:#1a4452;--hB:#102c37;--hC:#0a1b23}
+[data-tema="lacivert"]{--dark:#15233f;--dark-d:#0e1a30;--dark-2:#233559;--cream:#f4ecdd;--greige:#e9dfcd;--hA:#1c2d4b;--hB:#121e33;--hC:#0d1627}
+[data-tema="antrasit"]{--dark:#23272e;--dark-d:#15181d;--dark-2:#363c46;--cream:#f3efe6;--greige:#e8e3d6;--hA:#333945;--hB:#20242b;--hC:#14171c}
+[data-tema="kiremit"]{--dark:#4a2418;--dark-d:#2e150e;--dark-2:#6b3420;--cream:#f7ede1;--greige:#edddc8;--hA:#8a4228;--hB:#5a2a1b;--hC:#34170f}
+[data-tema="bordo"]{--dark:#4a1730;--dark-d:#2a0d1a;--dark-2:#6b2542;--cream:#f6ece2;--greige:#ecdccf;--hA:#5a1d38;--hB:#3a1224;--hC:#240a15}
+[data-tema="civit"]{--dark:#1f1d44;--dark-d:#131230;--dark-2:#2f2c63;--cream:#f4efe6;--greige:#e9e2d6;--hA:#2c2a62;--hB:#1b1a42;--hC:#111030}
+html{scroll-behavior:smooth}
+.tema-sec{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(255,255,255,.94);border:1px solid rgba(0,0,0,.12);border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:600 12px Inter,sans-serif;color:#1d1a17}
+.tema-l{padding:0 4px}
+.sw{width:28px;height:28px;border-radius:50%;border:2px solid #fff;outline:1px solid rgba(0,0,0,.2);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{outline:2px solid #8d6b30;outline-offset:2px}
+@media (max-width:640px){h1{font-size:38px!important}h2{font-size:30px!important}.tema-sec{left:8px;right:8px;justify-content:center;gap:6px}.sw{width:26px;height:26px}}
+
+body{margin:0;background:var(--cream)}
+a{color:var(--dark)}a:hover{color:var(--acc-t)}
 h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none}
+.dl{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.6s ease-out both}
+.parcel{animation:draw 7s ease-in-out infinite alternate}
+@keyframes draw{from{stroke-dashoffset:1}}
+.pt{transform-box:fill-box;transform-origin:center;animation:pop .5s ease-out both}
+@keyframes pop{from{opacity:0;transform:scale(.2)}}
+.sweep{transform-box:view-box;transform-origin:0 0;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scan{animation:scan 9s linear infinite}
+@keyframes scan{from{transform:translateY(0)}to{transform:translateY(560px)}}
+@media (prefers-reduced-motion: reduce){.dl,.parcel,.pt,.sweep,.scan{animation:none}}
 
-html{scroll-behavior:smooth}
-@media (max-width:640px){h1{font-size:38px!important}h2{font-size:30px!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "TRC Harita Mühendislik", "url": "https://trcharita.com.tr", "telephone": "+90 544 644 36 34", "email": "trcharita@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Fırat Mah. İnderesi Cad. No:31", "postalCode": "44320", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3439212, "longitude": 38.3351556}, "openingHours": "Mo-Su 08:30-18:00", "areaServed": "Malatya"}</script>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #16211C; background: #F4F6F2; width: 100%">
+<div style="font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--cream); width: 100%">
 
-<header style="background: #12382C; color: #FFFFFF">
+<header style="background: var(--hA); color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
-<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L36 34 H4 Z" fill="none" stroke="#B84A17" stroke-width="3" stroke-linejoin="round"></path><circle cx="20" cy="24" r="3.5" fill="#FFFFFF"></circle><path d="M20 15 V33 M11 24 H29" stroke="#FFFFFF" stroke-width="1.5"></path></svg>
-<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 1px">TRC</span><span style="font-size: 11px; letter-spacing: 2.5px; color: #CFE0D6">HARİTA MÜHENDİSLİK</span></span>
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L36 34 H4 Z" fill="none" stroke-width="3" stroke-linejoin="round" style="stroke:var(--gold-l)"></path><circle cx="20" cy="24" r="3.5" fill="#FFFFFF"></circle><path d="M20 15 V33 M11 24 H29" stroke="#FFFFFF" stroke-width="1.5"></path></svg>
+<span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 1px">TRC</span><span style="font-size: 11px; letter-spacing: 2.5px; color: rgba(255,255,255,.72)">HARİTA MÜHENDİSLİK</span></span>
 </a>
 <nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
 <a href="#hizmetler" style="color: #FFFFFF; text-decoration: none">Hizmetler</a>
 <a href="#surec" style="color: #FFFFFF; text-decoration: none">Nasıl çalışıyoruz</a>
 <a href="#iletisim" style="color: #FFFFFF; text-decoration: none">İletişim</a>
 </nav>
-<a class="btn" href="tel:+905446443634" style="background: #B84A17; color: #FFFFFF">0544 644 36 34</a>
+<a class="btn" href="tel:+905446443634" style="background: var(--brass); color: var(--dark-d)">0544 644 36 34</a>
 </div>
 </header>
 
-<section id="top" style="background: #12382C; color: #FFFFFF; position: relative; overflow: hidden">
-<svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.18"><g fill="none" stroke="#CFE0D6" stroke-width="1.2"><path d="M760 520 C820 380 980 330 1120 360 S1380 300 1440 220"></path><path d="M820 520 C870 410 1000 380 1130 400 S1380 350 1440 290"></path><path d="M880 520 C920 440 1020 420 1140 440 S1380 400 1440 360"></path><path d="M700 520 C760 340 940 270 1100 310 S1370 240 1440 150"></path><path d="M640 520 C700 300 900 210 1080 250 S1360 170 1440 80"></path><path d="M600 0 C700 90 860 120 1000 90 S1300 40 1440 60"></path></g><g stroke="#E8742A" stroke-width="2"><path d="M1180 170 V200 M1165 185 H1195"></path><path d="M960 330 V360 M945 345 H975"></path></g></svg>
+<section id="top" style="background: linear-gradient(160deg, var(--hA), var(--hB) 55%, var(--hC)); color: #FFFFFF; position: relative; overflow: hidden">
+<svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0 H0 V48" fill="none" stroke-width="0.6" style="stroke:rgba(255,255,255,.72)"></path></pattern><radialGradient id="beam" cx="0" cy="0.5" r="1"><stop offset="0" stop-opacity="0.35" style="stop-color:var(--gold-l)"></stop><stop offset="1" stop-opacity="0" style="stop-color:var(--gold-l)"></stop></radialGradient></defs>
+<rect width="1440" height="560" fill="url(#grid)" opacity="0.08"></rect>
+<g fill="none" stroke-width="1.2" opacity="0.28" style="stroke:rgba(255,255,255,.72)">
+<path class="dl" pathLength="1" style="animation-delay: 0s" d="M560 560 C640 420 820 360 980 380 S1300 320 1440 240"></path>
+<path class="dl" pathLength="1" style="animation-delay: .3s" d="M620 560 C690 450 840 410 990 420 S1300 370 1440 310"></path>
+<path class="dl" pathLength="1" style="animation-delay: .6s" d="M690 560 C750 480 870 460 1000 465 S1300 420 1440 380"></path>
+<path class="dl" pathLength="1" style="animation-delay: .9s" d="M500 560 C590 380 790 300 960 330 S1290 260 1440 170"></path>
+<path class="dl" pathLength="1" style="animation-delay: 1.2s" d="M440 560 C540 330 760 230 940 270 S1280 190 1440 90"></path>
+<path class="dl" pathLength="1" style="animation-delay: 1.5s" d="M520 0 C640 90 820 130 980 100 S1290 40 1440 70"></path>
+</g>
+<g transform="translate(1120 330)">
+<path class="sweep" d="M0 0 L300 -60 A306 306 0 0 1 300 60 Z" fill="url(#beam)"></path>
+</g>
+<polygon class="parcel" pathLength="1" points="1010,170 1270,140 1330,330 1170,410 990,330" fill-opacity="0.07" stroke-width="2" stroke-dasharray="1" stroke-linejoin="round" opacity="0.85" style="fill:var(--gold-l);stroke:var(--gold-l)"></polygon>
+<g font-family="Inter, sans-serif" font-size="12" letter-spacing="1" style="fill:var(--gold-l)">
+<g class="pt" style="animation-delay: .4s"><circle cx="1010" cy="170" r="5"></circle><text x="986" y="158" style="fill:var(--gold-l)">P1</text></g>
+<g class="pt" style="animation-delay: 1.1s"><circle cx="1270" cy="140" r="5"></circle><text x="1280" y="134" style="fill:var(--gold-l)">P2</text></g>
+<g class="pt" style="animation-delay: 1.8s"><circle cx="1330" cy="330" r="5"></circle><text x="1342" y="334" style="fill:var(--gold-l)">P3</text></g>
+<g class="pt" style="animation-delay: 2.5s"><circle cx="1170" cy="410" r="5"></circle><text x="1160" y="432" style="fill:var(--gold-l)">P4</text></g>
+<g class="pt" style="animation-delay: 3.2s"><circle cx="990" cy="330" r="5"></circle><text x="960" y="352" style="fill:var(--gold-l)">P5</text></g>
+</g>
+<g transform="translate(1120 330)"><path d="M0 -14 L12 8 H-12 Z" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"></path><circle r="2.5" fill="#FFFFFF"></circle></g>
+<g transform="translate(1370 70)" opacity="0.6"><path d="M0 -22 L7 6 L0 0 L-7 6 Z" style="fill:rgba(255,255,255,.72)"></path><text x="-5" y="22" font-family="Inter, sans-serif" font-size="12" font-weight="600" style="fill:rgba(255,255,255,.72)">K</text></g>
+<rect class="scan" x="0" y="0" width="1440" height="2" opacity="0.12" style="fill:var(--gold-l)"></rect>
+</svg>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 88px 24px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: #F3B48C; font-weight: 600">MALATYA · HARİTA VE KADASTRO</p>
+<p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: var(--gold-l); font-weight: 600">MALATYA · HARİTA VE KADASTRO</p>
 <h1 style="margin: 0; font-size: 56px; line-height: 1.08; font-weight: 700">Arsanızın sınırı net,<br>işiniz zamanında.</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #DCE8E0; max-width: 580px">Aplikasyondan ifraz ve tevhide, halihazır haritadan cins değişikliğine kadar tüm harita ve kadastro işlerinizi tek büroda, ölçüden tapuya kadar takip ediyoruz.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: rgba(255,255,255,.84); max-width: 580px">Aplikasyondan ifraz ve tevhide, halihazır haritadan cins değişikliğine kadar tüm harita ve kadastro işlerinizi tek büroda, ölçüden tapuya kadar takip ediyoruz.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="btn" href="tel:+905446443634" style="background: #B84A17; color: #FFFFFF">Hemen arayın</a>
-<a class="btn" href="https://wa.me/905446443634" style="background: #FFFFFF; color: #12382C">WhatsApp'tan yazın</a>
+<a class="btn" href="tel:+905446443634" style="background: var(--brass); color: var(--dark-d)">Hemen arayın</a>
+<a class="btn" href="https://wa.me/905446443634" style="background: #FFFFFF; color: var(--dark)">WhatsApp'tan yazın</a>
 </div>
+<p style="margin: 0; font-size: 15px; color: rgba(255,255,255,.84)"><span style="color: var(--gold-l); font-weight: 600">Google'da 4,9 / 5</span> · 23 müşteri yorumu · Her gün 08:30 – 18:00</p>
 </div>
-<div style="flex: 1 1 300px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.22); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 13px; letter-spacing: 2px; color: #CFE0D6">GOOGLE DEĞERLENDİRMESİ</p>
-<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 700; line-height: 1">4,9<span style="font-size: 22px; color: #CFE0D6"> / 5</span></p>
-<p style="margin: 0; font-size: 16px; color: #DCE8E0">23 müşteri yorumu</p>
-<div style="height: 1px; background: rgba(255,255,255,0.22)"></div>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #DCE8E0">Fırat Mah. İnderesi Cad. No:31, Malatya<br>Her gün 08:30 – 18:00</p>
-</div>
+<div aria-hidden="true" style="flex: 1 1 300px; min-height: 340px"></div>
 </div>
 </section>
 
 <section id="hizmetler" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px">
-<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: #B84A17; font-weight: 600">HİZMETLERİMİZ</p>
-<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: #12382C">Harita ve kadastroda ihtiyacınız olan her iş</h2>
+<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">HİZMETLERİMİZ</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Harita ve kadastroda ihtiyacınız olan her iş</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Aplikasyon</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Parsel ve yapı sınırlarının arazide yerine işaretlenmesi, inşaat öncesi yapı aplikasyonu.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Aplikasyon</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Parsel ve yapı sınırlarının arazide yerine işaretlenmesi, inşaat öncesi yapı aplikasyonu.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Röperli kroki</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Yapı ruhsatı ve iskân için gereken röperli kroki ve plankote çalışmaları.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Röperli kroki</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Yapı ruhsatı ve iskân için gereken röperli kroki ve plankote çalışmaları.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Halihazır harita</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Proje ve imar işlemleri için arazinin mevcut durumunu gösteren ölçekli haritalar.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Halihazır harita</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Proje ve imar işlemleri için arazinin mevcut durumunu gösteren ölçekli haritalar.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">İfraz ve tevhid</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Parsel bölme ve birleştirme işlemlerinin ölçüm, proje ve tescil süreci.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">İfraz ve tevhid</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Parsel bölme ve birleştirme işlemlerinin ölçüm, proje ve tescil süreci.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Cins değişikliği</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Tapudaki niteliğin, örneğin arsadan kargir eve, güncellenmesi.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Cins değişikliği</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Tapudaki niteliğin, örneğin arsadan kargir eve, güncellenmesi.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Yola terk ve ihdas</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Yola terk, ihdas ve kamulaştırma kaynaklı parsel düzenlemeleri.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Yola terk ve ihdas</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Yola terk, ihdas ve kamulaştırma kaynaklı parsel düzenlemeleri.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">İmar uygulaması</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">İmar planına göre ada ve parsel düzenlemesi, 18. madde uygulamaları.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">İmar uygulaması</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">İmar planına göre ada ve parsel düzenlemesi, 18. madde uygulamaları.</p>
 </div>
 
-<div style="background: #FFFFFF; border: 1px solid #DCE3DD; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke="#12382C" stroke-width="2" stroke-linejoin="round"></path><circle cx="16" cy="19" r="2.5" fill="#B84A17"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: #12382C">Ada ve parsel ölçümleri</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4B5A52">Sınır tespiti, alan hesabı ve kadastro işlemleri için arazi ölçümleri.</p>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
+<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Ada ve parsel ölçümleri</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Sınır tespiti, alan hesabı ve kadastro işlemleri için arazi ölçümleri.</p>
 </div>
 
 </div>
 </section>
 
 <section id="surec" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px">
-<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: #B84A17; font-weight: 600">NASIL ÇALIŞIYORUZ</p>
-<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: #12382C">Üç adımda sonuç</h2>
+<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">NASIL ÇALIŞIYORUZ</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Üç adımda sonuç</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<div style="border-top: 3px solid #12382C; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: #B84A17">01</p><h3 style="margin: 0; font-size: 22px; color: #12382C">Arayın, işinizi anlatın</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4B5A52">Tapu ya da parsel bilgisiyle bizi arayın veya WhatsApp'tan yazın. Hangi işlemin gerektiğini birlikte netleştirelim.</p></div>
-<div style="border-top: 3px solid #12382C; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: #B84A17">02</p><h3 style="margin: 0; font-size: 22px; color: #12382C">Arazide ölçüm</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4B5A52">Ekibimiz belirlenen gün sahaya gelir, ölçümü yapar ve sınır noktalarını yerinde gösterir.</p></div>
-<div style="border-top: 3px solid #12382C; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: #B84A17">03</p><h3 style="margin: 0; font-size: 22px; color: #12382C">Dosya ve tescil takibi</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4B5A52">Haritayı hazırlar, kadastro ve tapu müdürlüğündeki süreci sizin yerinize takip ederiz.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">01</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Arayın, işinizi anlatın</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Tapu ya da parsel bilgisiyle bizi arayın veya WhatsApp'tan yazın. Hangi işlemin gerektiğini birlikte netleştirelim.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">02</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Arazide ölçüm</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Ekibimiz belirlenen gün sahaya gelir, ölçümü yapar ve sınır noktalarını yerinde gösterir.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">03</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Dosya ve tescil takibi</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Haritayı hazırlar, kadastro ve tapu müdürlüğündeki süreci sizin yerinize takip ederiz.</p></div>
 </div>
 </section>
 
-<section id="iletisim" style="background: #FFFFFF; border-top: 1px solid #DCE3DD">
+<section id="iletisim" style="background: #FFFFFF; border-top: 1px solid var(--greige)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: #B84A17; font-weight: 600">İLETİŞİM</p>
-<h2 style="margin: 0; font-size: 40px; line-height: 1.15; color: #12382C">Büromuza uğrayın ya da arayın</h2>
+<p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">İLETİŞİM</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.15; color: var(--dark)">Büromuza uğrayın ya da arayın</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 32px; font-size: 16px; line-height: 1.6">
-<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: #4B5A52">ADRES</p><p style="margin: 4px 0 0">Fırat Mah. İnderesi Cad. No:31<br>44320 Malatya</p></div>
-<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: #4B5A52">TELEFON / WHATSAPP</p><p style="margin: 4px 0 0"><a href="tel:+905446443634">0544 644 36 34</a></p></div>
-<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: #4B5A52">E-POSTA</p><p style="margin: 4px 0 0"><a href="mailto:trcharita@gmail.com">trcharita@gmail.com</a></p></div>
-<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: #4B5A52">ÇALIŞMA SAATLERİ</p><p style="margin: 4px 0 0">Her gün 08:30 – 18:00</p></div>
+<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">ADRES</p><p style="margin: 4px 0 0">Fırat Mah. İnderesi Cad. No:31<br>44320 Malatya</p></div>
+<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">TELEFON / WHATSAPP</p><p style="margin: 4px 0 0"><a href="tel:+905446443634">0544 644 36 34</a></p></div>
+<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">E-POSTA</p><p style="margin: 4px 0 0"><a href="mailto:trcharita@gmail.com">trcharita@gmail.com</a></p></div>
+<div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">ÇALIŞMA SAATLERİ</p><p style="margin: 4px 0 0">Her gün 08:30 – 18:00</p></div>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=TRC+Harita+M%C3%BChendislik+Malatya&amp;query_place_id=ChIJZ5XE3vw3dkARRk4pRMF9aB4" style="background: #12382C; color: #FFFFFF">Yol tarifi al</a>
-<a class="btn" href="https://wa.me/905446443634" style="background: #F4F6F2; color: #12382C; border: 1px solid #C9D3CC">WhatsApp</a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=TRC+Harita+M%C3%BChendislik+Malatya&amp;query_place_id=ChIJZ5XE3vw3dkARRk4pRMF9aB4" style="background: var(--dark); color: #FFFFFF">Yol tarifi al</a>
+<a class="btn" href="https://wa.me/905446443634" style="background: var(--cream); color: var(--dark); border: 1px solid var(--greige)">WhatsApp</a>
 </div>
 </div>
-<div style="flex: 1 1 360px; min-height: 320px; border-radius: 16px; background: #E3EAE4; display: flex; align-items: center; justify-content: center; color: #4B5A52; font-size: 15px"><iframe title="TRC Harita Mühendislik konumu" src="https://www.google.com/maps?q=TRC+Harita+M%C3%BChendislik+Malatya&amp;output=embed" style="border:0;width:100%;height:100%;min-height:320px;border-radius:16px" loading="lazy"></iframe></div>
+<div style="flex: 1 1 360px; min-height: 320px; border-radius: 16px; background: var(--greige); display: flex; align-items: center; justify-content: center; color: var(--mute); font-size: 15px"><iframe title="TRC Harita Mühendislik konumu" src="https://www.google.com/maps?q=TRC+Harita+M%C3%BChendislik+Malatya&amp;output=embed" style="border:0;width:100%;height:100%;min-height:320px;border-radius:16px" loading="lazy"></iframe></div>
 </div>
 </section>
 
-<footer style="background: #0D2A21; color: #CFE0D6">
+<footer style="background: var(--dark-d); color: rgba(255,255,255,.72)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
 <span>© 2026 TRC Harita Mühendislik · Malatya</span>
 <span>trcharita.com.tr</span>
 </div>
 </footer>
 </div>
+<div class="tema-sec" role="group" aria-label="Renk seçenekleri">
+<span class="tema-l">Renk</span><button type="button" class="sw" data-t="yesil" aria-label="Orman yeşili" title="Orman yeşili" style="background:linear-gradient(135deg,#1d4a39 0 50%,#f3efe4 50%)"></button><button type="button" class="sw" data-t="petrol" aria-label="Petrol" title="Petrol" style="background:linear-gradient(135deg,#1a4452 0 50%,#f2eee2 50%)"></button><button type="button" class="sw" data-t="lacivert" aria-label="Lacivert" title="Lacivert" style="background:linear-gradient(135deg,#1c2d4b 0 50%,#f4ecdd 50%)"></button><button type="button" class="sw" data-t="antrasit" aria-label="Antrasit" title="Antrasit" style="background:linear-gradient(135deg,#333945 0 50%,#f3efe6 50%)"></button><button type="button" class="sw" data-t="kiremit" aria-label="Kiremit" title="Kiremit" style="background:linear-gradient(135deg,#8a4228 0 50%,#f7ede1 50%)"></button><button type="button" class="sw" data-t="bordo" aria-label="Bordo" title="Bordo" style="background:linear-gradient(135deg,#5a1d38 0 50%,#f6ece2 50%)"></button><button type="button" class="sw" data-t="civit" aria-label="Çivit" title="Çivit" style="background:linear-gradient(135deg,#2c2a62 0 50%,#f4efe6 50%)"></button>
+</div>
+<script>
+(function(){var h=document.documentElement,b=document.querySelectorAll('.sw');
+function set(t){h.setAttribute('data-tema',t);b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.t===t)});try{localStorage.setItem('trc-tema',t)}catch(e){}}
+var s=null;try{s=localStorage.getItem('trc-tema')}catch(e){}
+set(s&&document.querySelector('.sw[data-t="'+s+'"]')?s:'yesil');
+b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.t)})});})();
+</script>
 </body>
 </html>

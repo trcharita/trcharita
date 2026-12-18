@@ -26,6 +26,7 @@ html{scroll-behavior:smooth}
 .tema-sec{position:fixed;right:16px;bottom:16px;z-index:50;display:flex;align-items:center;gap:8px;padding:8px 10px;background:rgba(255,255,255,.94);border:1px solid rgba(0,0,0,.12);border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.18);font:600 12px Inter,sans-serif;color:#1d1a17}
 .tema-l{padding:0 4px}
 .sw{width:28px;height:28px;border-radius:50%;border:2px solid #fff;outline:1px solid rgba(0,0,0,.2);cursor:pointer;padding:0}
+summary{list-style-position:outside}details[open] summary{margin-bottom:0}
 .sw[aria-pressed="true"]{outline:2px solid #8d6b30;outline-offset:2px}
 @media (max-width:640px){h1{font-size:38px!important}h2{font-size:30px!important}.tema-sec{left:8px;right:8px;justify-content:center;gap:6px}.sw{width:26px;height:26px}}
 
@@ -46,6 +47,7 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "TRC Harita Mühendislik", "url": "https://trcharita.com.tr", "telephone": "+90 544 644 36 34", "email": "trcharita@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Fırat Mah. İnderesi Cad. No:31", "postalCode": "44320", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3439212, "longitude": 38.3351556}, "openingHours": "Mo-Su 08:30-18:00", "areaServed": "Malatya"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Aplikasyon nedir, ne zaman gerekir?", "acceptedAnswer": {"@type": "Answer", "text": "Tapudaki parsel sınırlarının arazide yerine gösterilmesidir. Arsa alırken, duvar ya da çit çekmeden önce, komşuyla sınır anlaşmazlığında ve inşaata başlamadan önce yaptırılır."}}, {"@type": "Question", "name": "İşlemler ne kadar sürer?", "acceptedAnswer": {"@type": "Answer", "text": "İşlemin türüne, parselin durumuna ve kurumların yoğunluğuna göre değişir. Ön görüşmede işinize özel bir takvim veririz ve her aşamada sizi bilgilendiririz."}}, {"@type": "Question", "name": "Ücret nasıl belirleniyor?", "acceptedAnswer": {"@type": "Answer", "text": "İşlemin türüne, parselin büyüklüğüne ve konumuna göre belirlenir. Ada-parsel bilgisini ilettiğinizde net fiyatı söyleriz."}}, {"@type": "Question", "name": "Tapu müdürlüğüne kendim gitmem gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Teknik dosya ve kurum takibi bizde. Tescile tabi işlemlerde son aşamada malik imzası gerekebilir; randevu tarihini takip edip size bildiririz."}}, {"@type": "Question", "name": "Ölçüm günü arazide bulunmam gerekiyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Ölçüm için şart değildir. Sınır gösterme (aplikasyon) günü sizin ya da bir yakınınızın arazide olması, noktaları birlikte görmek için iyi olur."}}]}</script>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--cream); width: 100%">
@@ -58,7 +60,9 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 </a>
 <nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
 <a href="#hizmetler" style="color: #FFFFFF; text-decoration: none">Hizmetler</a>
-<a href="#surec" style="color: #FFFFFF; text-decoration: none">Nasıl çalışıyoruz</a>
+<a href="#surec" style="color: #FFFFFF; text-decoration: none">İş akışı</a>
+<a href="#belgeler" style="color: #FFFFFF; text-decoration: none">Belgeler</a>
+<a href="#sss" style="color: #FFFFFF; text-decoration: none">SSS</a>
 <a href="#iletisim" style="color: #FFFFFF; text-decoration: none">İletişim</a>
 </nav>
 <a class="btn" href="tel:+905446443634" style="background: var(--brass); color: var(--dark-d)">0544 644 36 34</a>
@@ -109,76 +113,74 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 
 <section id="hizmetler" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 40px">
 <p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">HİZMETLERİMİZ</p>
-<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Harita ve kadastroda ihtiyacınız olan her iş</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Aplikasyon</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Parsel ve yapı sınırlarının arazide yerine işaretlenmesi, inşaat öncesi yapı aplikasyonu.</p>
+<h2 style="margin: 0 0 12px; font-size: 40px; line-height: 1.15; color: var(--dark)">Ölçümden tescile, tek elden</h2>
+<p style="margin: 0 0 40px; font-size: 17px; line-height: 1.6; color: var(--mute); max-width: 720px">Tapu ve kadastro işlemlerinizde arazi ölçümünü, harita ve dosya hazırlığını ve kurumlardaki takibi aynı ekip yürütür. Siz tek bir muhatapla görüşürsünüz.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid var(--greige); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Tescile tabi işlemler</h3><span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--acc-t); border: 1px solid var(--greige); border-radius: 999px; padding: 4px 10px">TAPUYA İŞLENİR</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">İfraz (ayırma)</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Parselin imar durumuna uygun olarak birden fazla parsele bölünmesi: ölçüm, ifraz haritası ve tescil dosyası.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Tevhid (birleştirme)</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Bitişik parsellerin tek parselde birleştirilmesi ve yeni parselin tapuya işlenmesi.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Cins değişikliği</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Tapudaki niteliğin güncellenmesi; örneğin arsa iken üzerine yapı yapılan taşınmazın yapılı olarak tescili.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Yola terk ve ihdas</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">İmar yolu nedeniyle parselden yola terk ya da yoldan parsele ihdas işlemleri.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">İrtifak hakkı</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Geçit, kanal veya enerji hattı gibi irtifak haklarının kurulması ve terkini için gereken harita ve dosya.</p></div>
 </div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Röperli kroki</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Yapı ruhsatı ve iskân için gereken röperli kroki ve plankote çalışmaları.</p>
 </div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Halihazır harita</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Proje ve imar işlemleri için arazinin mevcut durumunu gösteren ölçekli haritalar.</p>
+<div style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid var(--greige); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Ölçüm ve proje işleri</h3><span style="font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--acc-t); border: 1px solid var(--greige); border-radius: 999px; padding: 4px 10px">RUHSAT VE PROJE İÇİN</span></div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Aplikasyon (sınır gösterme)</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Tapudaki parsel sınırlarının arazide yerine gösterilmesi ve köşe noktalarının işaretlenmesi.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Yapı aplikasyonu ve röperli kroki</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">İnşaat öncesi binanın parsele yerleştirilmesi; ruhsat ve iskân için röperli kroki.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Halihazır harita ve plankote</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Mimari ve statik projelere altlık olacak, arazinin mevcut durumunu ve kotlarını gösteren ölçekli haritalar.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">İmar uygulaması</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">İmar planına göre ada ve parsel düzenlemesi, 18. madde uygulamalarına yönelik ölçüm ve haritalar.</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600; color: var(--dark)">Sınır tespiti ve alan ölçümü</p><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Tarla, arsa ve bahçelerde sınır belirleme, alan hesabı ve komşu sınırı sorunlarında teknik ölçüm.</p></div>
 </div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">İfraz ve tevhid</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Parsel bölme ve birleştirme işlemlerinin ölçüm, proje ve tescil süreci.</p>
 </div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Cins değişikliği</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Tapudaki niteliğin, örneğin arsadan kargir eve, güncellenmesi.</p>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Yola terk ve ihdas</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Yola terk, ihdas ve kamulaştırma kaynaklı parsel düzenlemeleri.</p>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">İmar uygulaması</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">İmar planına göre ada ve parsel düzenlemesi, 18. madde uygulamaları.</p>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--dark)"></path><circle cx="16" cy="19" r="2.5" style="fill:var(--acc-t)"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; color: var(--dark)">Ada ve parsel ölçümleri</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--mute)">Sınır tespiti, alan hesabı ve kadastro işlemleri için arazi ölçümleri.</p>
-</div>
-
 </div>
 </section>
 
-<section id="surec" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px">
-<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">NASIL ÇALIŞIYORUZ</p>
-<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Üç adımda sonuç</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">01</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Arayın, işinizi anlatın</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Tapu ya da parsel bilgisiyle bizi arayın veya WhatsApp'tan yazın. Hangi işlemin gerektiğini birlikte netleştirelim.</p></div>
-<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">02</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Arazide ölçüm</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Ekibimiz belirlenen gün sahaya gelir, ölçümü yapar ve sınır noktalarını yerinde gösterir.</p></div>
-<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--acc-t)">03</p><h3 style="margin: 0; font-size: 22px; color: var(--dark)">Dosya ve tescil takibi</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--mute)">Haritayı hazırlar, kadastro ve tapu müdürlüğündeki süreci sizin yerinize takip ederiz.</p></div>
+<section id="surec" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 56px">
+<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">İŞ AKIŞIMIZ</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Bir dosyanın bizdeki yolculuğu</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--acc-t)">01</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Ön görüşme</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Ada-parsel ya da tapu bilgisiyle işin kapsamını, gereken belgeleri ve takvimi netleştiririz.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--acc-t)">02</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Ön araştırma</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Parselin kadastro ve tapu kayıtlarını, belediyedeki imar durumunu inceleriz.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--acc-t)">03</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Arazi ölçümü</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Belirlenen gün sahaya çıkar, ölçümü yapar, gerekirse sınır noktalarını yerinde işaretleriz.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--acc-t)">04</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Harita ve dosya</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Ölçüm verisinden haritayı çizer, mevzuata uygun teknik dosyayı hazırlarız.</p></div>
+<div style="border-top: 3px solid var(--dark); padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: var(--acc-t)">05</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Kontrol ve tescil</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Dosyayı kadastro müdürlüğü kontrolüne sunar, tescile kadar takip eder, sonucu size bildiririz.</p></div>
+</div>
+</section>
+
+<section id="belgeler" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 56px">
+<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">GEREKEN BELGELER</p>
+<h2 style="margin: 0 0 12px; font-size: 40px; line-height: 1.15; color: var(--dark)">Başvururken yanınızda olsun</h2>
+<p style="margin: 0 0 32px; font-size: 16px; line-height: 1.6; color: var(--mute); max-width: 720px">Bu liste genel bir rehberdir. İşinize özel listeyi ön görüşmede veriyoruz.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Tüm işlemlerde</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Malikin kimlik bilgisi ve ada-parsel numarası ya da tapu bilgisi. Vekâleten başvuruda vekâletname, mirasçılar için veraset ilamı, şirketlerde imza sirküleri veya yetki belgesi.</p></div>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Cins değişikliği</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Arsa iken üzerine yapı yapılan taşınmazlarda yapı kullanma izin belgesi (iskân).</p></div>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 19px; color: var(--dark)">İfraz ve tevhid</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Belediyeden alınan encümen kararı ve karara ait belgeler. Encümen sürecini de birlikte planlıyoruz.</p></div>
+<div style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Aplikasyon</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Ada-parsel bilgisi çoğu zaman yeterlidir. Sınır gösterilecek gün arazide bulunmanızı öneririz.</p></div>
+</div>
+</section>
+
+<section id="sss" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 88px">
+<p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">SIK SORULANLAR</p>
+<h2 style="margin: 0 0 32px; font-size: 40px; line-height: 1.15; color: var(--dark)">Merak edilenler</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 880px">
+<details style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 12px; padding: 18px 22px"><summary style="cursor: pointer; font-size: 17px; font-weight: 600; color: var(--dark)">Aplikasyon nedir, ne zaman gerekir?</summary><p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Tapudaki parsel sınırlarının arazide yerine gösterilmesidir. Arsa alırken, duvar ya da çit çekmeden önce, komşuyla sınır anlaşmazlığında ve inşaata başlamadan önce yaptırılır.</p></details>
+<details style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 12px; padding: 18px 22px"><summary style="cursor: pointer; font-size: 17px; font-weight: 600; color: var(--dark)">İşlemler ne kadar sürer?</summary><p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--mute)">İşlemin türüne, parselin durumuna ve kurumların yoğunluğuna göre değişir. Ön görüşmede işinize özel bir takvim veririz ve her aşamada sizi bilgilendiririz.</p></details>
+<details style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 12px; padding: 18px 22px"><summary style="cursor: pointer; font-size: 17px; font-weight: 600; color: var(--dark)">Ücret nasıl belirleniyor?</summary><p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--mute)">İşlemin türüne, parselin büyüklüğüne ve konumuna göre belirlenir. Ada-parsel bilgisini ilettiğinizde net fiyatı söyleriz.</p></details>
+<details style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 12px; padding: 18px 22px"><summary style="cursor: pointer; font-size: 17px; font-weight: 600; color: var(--dark)">Tapu müdürlüğüne kendim gitmem gerekiyor mu?</summary><p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Teknik dosya ve kurum takibi bizde. Tescile tabi işlemlerde son aşamada malik imzası gerekebilir; randevu tarihini takip edip size bildiririz.</p></details>
+<details style="background: #FFFFFF; border: 1px solid var(--greige); border-radius: 12px; padding: 18px 22px"><summary style="cursor: pointer; font-size: 17px; font-weight: 600; color: var(--dark)">Ölçüm günü arazide bulunmam gerekiyor mu?</summary><p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Ölçüm için şart değildir. Sınır gösterme (aplikasyon) günü sizin ya da bir yakınınızın arazide olması, noktaları birlikte görmek için iyi olur.</p></details>
 </div>
 </section>
 
 <section id="iletisim" style="background: #FFFFFF; border-top: 1px solid var(--greige)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 48px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">İLETİŞİM</p>
 <h2 style="margin: 0; font-size: 40px; line-height: 1.15; color: var(--dark)">Büromuza uğrayın ya da arayın</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 32px; font-size: 16px; line-height: 1.6">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px 32px; font-size: 16px; line-height: 1.6">
 <div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">ADRES</p><p style="margin: 4px 0 0">Fırat Mah. İnderesi Cad. No:31<br>44320 Malatya</p></div>
 <div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">TELEFON / WHATSAPP</p><p style="margin: 4px 0 0"><a href="tel:+905446443634">0544 644 36 34</a></p></div>
 <div><p style="margin: 0; font-size: 13px; letter-spacing: 1.5px; color: var(--mute)">E-POSTA</p><p style="margin: 4px 0 0"><a href="mailto:trcharita@gmail.com">trcharita@gmail.com</a></p></div>
@@ -189,7 +191,17 @@ h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
 <a class="btn" href="https://wa.me/905446443634" style="background: var(--cream); color: var(--dark); border: 1px solid var(--greige)">WhatsApp</a>
 </div>
 </div>
-<div style="flex: 1 1 360px; min-height: 320px; border-radius: 16px; background: var(--greige); display: flex; align-items: center; justify-content: center; color: var(--mute); font-size: 15px"><iframe title="TRC Harita Mühendislik konumu" src="https://www.google.com/maps?q=TRC+Harita+M%C3%BChendislik+Malatya&amp;output=embed" style="border:0;width:100%;height:100%;min-height:320px;border-radius:16px" loading="lazy"></iframe></div>
+<form id="talep" style="flex: 1 1 380px; min-width: 0; background: var(--cream); border: 1px solid var(--greige); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; color: var(--dark)">Hızlı ön talep</h3>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: var(--mute)">Formu doldurun, bilgileriniz WhatsApp mesajı olarak hazırlansın; gönder tuşuna basmanız yeterli.</p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark)">Adınız<input name="ad" required style="min-height: 44px; padding: 0 12px; border: 1px solid var(--greige); border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark)">İşlem<select name="islem" style="min-height: 44px; padding: 0 12px; border: 1px solid var(--greige); border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"><option>Aplikasyon</option><option>Yapı aplikasyonu / röperli kroki</option><option>Halihazır harita / plankote</option><option>İfraz (ayırma)</option><option>Tevhid (birleştirme)</option><option>Cins değişikliği</option><option>Yola terk / ihdas</option><option>İmar uygulaması</option><option>Diğer</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--dark)">Ada / parsel ve mahalle (biliyorsanız)<input name="parsel" style="min-height: 44px; padding: 0 12px; border: 1px solid var(--greige); border-radius: 8px; font: inherit; font-weight: 400; background: #FFFFFF"></label>
+<button type="submit" class="btn" style="justify-content: center; border: 0; cursor: pointer; background: var(--dark); color: #FFFFFF">WhatsApp ile gönder</button>
+</form>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 88px">
+<div style="height: 340px; border-radius: 16px; background: var(--greige); display: flex; align-items: center; justify-content: center; color: var(--mute); font-size: 15px"><iframe title="TRC Harita Mühendislik konumu" src="https://www.google.com/maps?q=TRC+Harita+M%C3%BChendislik+Malatya&amp;output=embed" style="border:0;width:100%;height:100%;border-radius:16px" loading="lazy"></iframe></div>
 </div>
 </section>
 
@@ -209,6 +221,7 @@ function set(t){h.setAttribute('data-tema',t);b.forEach(function(x){x.setAttribu
 var s=null;try{s=localStorage.getItem('trc-tema')}catch(e){}
 set(s&&document.querySelector('.sw[data-t="'+s+'"]')?s:'yesil');
 b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.t)})});})();
+(function(){var f=document.getElementById('talep');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var t='Merhaba, ben '+(d.get('ad')||'')+'. '+d.get('islem')+' işlemi için bilgi almak istiyorum.'+(d.get('parsel')?' Ada/parsel: '+d.get('parsel')+'.':'');window.open('https://wa.me/905446443634?text='+encodeURIComponent(t),'_blank')});})();
 </script>
 </body>
 </html>

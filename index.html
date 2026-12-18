@@ -10,7 +10,7 @@
 <meta property="og:description" content="Malatya'da harita ve kadastro işleriniz: aplikasyon, röperli kroki, ifraz-tevhid, cins değişikliği.">
 <meta property="og:url" content="https://trcharita.com.tr/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23143428'/%3E%3Ccircle cx='20' cy='20' r='14' fill='none' stroke='%23e3c47c' stroke-width='2.4'/%3E%3Cpolygon points='13,14.5 25.5,12 28,25 15,28' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23143428'/%3E%3Crect x='13' y='6' width='14' height='11' rx='2' fill='none' stroke='%23e3c47c' stroke-width='2.4'/%3E%3Cpath d='M20 19 L12 35 M20 19 L28 35 M20 19 V35' stroke='%23e3c47c' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
 <style>
@@ -39,16 +39,18 @@ h3{font-weight:700}
 @media (max-width:1180px){.plan{display:none}}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none}
 .dl{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 2.6s ease-out both}
-.parcel{animation:draw 2.4s ease-out .4s both}
+.parcel{animation:draw 1.6s ease-out .3s both}
 @keyframes draw{from{stroke-dashoffset:1}}
 .pt{transform-box:fill-box;transform-origin:center;animation:pop .5s ease-out both}
 @keyframes pop{from{opacity:0;transform:scale(.2)}}
-.pin{animation:drop .9s cubic-bezier(.3,1.4,.5,1) 2.2s both}
+.rise{animation:rise 1s cubic-bezier(.3,1.3,.5,1) 1.6s both}
+@keyframes rise{from{opacity:0;translate:0 22px}}
+.pin{animation:drop .9s cubic-bezier(.3,1.4,.5,1) 2.4s both}
 .pin path,.pin circle{transform-box:fill-box}
 @keyframes drop{from{opacity:0;translate:0 -40px}}
 .scan{animation:scan 9s linear infinite}
 @keyframes scan{from{transform:translateY(0)}to{transform:translateY(560px)}}
-@media (prefers-reduced-motion: reduce){.dl,.parcel,.pt,.pin,.scan{animation:none}}
+@media (prefers-reduced-motion: reduce){.dl,.parcel,.pt,.pin,.rise,.scan{animation:none}}
 
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "TRC Harita Mühendislik", "url": "https://trcharita.com.tr", "telephone": "+90 544 644 36 34", "email": "trcharita@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Fırat Mah. İnderesi Cad. No:31", "postalCode": "44320", "addressLocality": "Malatya", "addressCountry": "TR"}, "geo": {"@type": "GeoCoordinates", "latitude": 38.3439212, "longitude": 38.3351556}, "openingHours": "Mo-Su 08:30-18:00", "areaServed": "Malatya"}</script>
@@ -60,7 +62,7 @@ h3{font-weight:700}
 <header style="background: var(--hA); color: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF">
-<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke-width="2.2" style="stroke:var(--gold-l)"></circle><path d="M20 1.5 V8 M20 32 V38.5 M1.5 20 H8 M32 20 H38.5" stroke-width="2.2" stroke-linecap="round" style="stroke:var(--gold-l)"></path><polygon points="13,14.5 25.5,12 28,25 15,28" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" style="fill:var(--gold-l)"></polygon><circle cx="25.5" cy="12" r="2.6" style="fill:var(--gold-l)"></circle></svg>
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="12.5" y="4" width="15" height="13" rx="2.5" fill="none" stroke-width="2.2" style="stroke:var(--gold-l)"></rect><circle cx="20" cy="10.5" r="3.4" fill="none" stroke="#FFFFFF" stroke-width="2"></circle><path d="M23.4 10.5 H30" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path><path d="M14 20 H26" stroke-width="2.4" stroke-linecap="round" style="stroke:var(--gold-l)"></path><path d="M20 20 L10.5 37 M20 20 L29.5 37 M20 20 V37" stroke-width="2.2" stroke-linecap="round" style="stroke:var(--gold-l)"></path></svg>
 <span style="display: flex; flex-direction: column; line-height: 1.1"><span style="font-weight: 700; font-size: 24px; letter-spacing: 1px">TRC</span><span style="font-size: 11px; letter-spacing: 2.5px; color: rgba(255,255,255,.72)">HARİTA MÜHENDİSLİK</span></span>
 </a>
 <nav aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
@@ -76,7 +78,7 @@ h3{font-weight:700}
 
 <section id="top" style="background: linear-gradient(160deg, var(--hA), var(--hB) 55%, var(--hC)); color: #FFFFFF; position: relative; overflow: hidden">
 <svg viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
-<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0 H0 V48" fill="none" stroke-width="0.6" style="stroke:rgba(255,255,255,.72)"></path></pattern><radialGradient id="beam" cx="0" cy="0.5" r="1"><stop offset="0" stop-opacity="0.35" style="stop-color:var(--gold-l)"></stop><stop offset="1" stop-opacity="0" style="stop-color:var(--gold-l)"></stop></radialGradient></defs>
+<defs><linearGradient id="fadeLg" x1="0" x2="1"><stop offset="0.38" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="0.62" stop-color="#FFFFFF" stop-opacity="1"></stop></linearGradient><mask id="fadeL"><rect width="1440" height="560" fill="url(#fadeLg)"></rect></mask><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0 H0 V48" fill="none" stroke-width="0.6" style="stroke:rgba(255,255,255,.72)"></path></pattern><radialGradient id="beam" cx="0" cy="0.5" r="1"><stop offset="0" stop-opacity="0.35" style="stop-color:var(--gold-l)"></stop><stop offset="1" stop-opacity="0" style="stop-color:var(--gold-l)"></stop></radialGradient></defs>
 <rect width="1440" height="560" fill="url(#grid)" opacity="0.08"></rect>
 <g fill="none" stroke-width="1.2" opacity="0.28" style="stroke:rgba(255,255,255,.72)">
 <path class="dl" pathLength="1" style="animation-delay: 0s" d="M560 560 C640 420 820 360 980 380 S1300 320 1440 240"></path>
@@ -86,38 +88,66 @@ h3{font-weight:700}
 <path class="dl" pathLength="1" style="animation-delay: 1.2s" d="M440 560 C540 330 760 230 940 270 S1280 190 1440 90"></path>
 <path class="dl" pathLength="1" style="animation-delay: 1.5s" d="M520 0 C640 90 820 130 980 100 S1290 40 1440 70"></path>
 </g>
-<g class="plan">
-<path d="M840 292 L1440 262 L1440 318 L850 350 Z" fill="#FFFFFF" opacity="0.06"></path>
-<text x="1160" y="303" text-anchor="middle" opacity="0.55" font-family="Inter, sans-serif" font-size="12" letter-spacing="4" transform="rotate(-3 1160 303)" style="fill:rgba(255,255,255,.72)">YOL</text>
-<polygon points="860,70 978,63 992,262 875,270" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="926" y="170" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">1</text>
-<polygon points="978,63 1085,57 1098,255 992,262" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1038" y="164" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">2</text>
-<polygon points="1085,57 1181,52 1193,249 1098,255" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1139" y="157" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">3</text>
-<polygon points="1181,52 1288,46 1299,242 1193,249" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1240" y="151" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">4</text>
-<polygon points="1288,46 1395,40 1405,235 1299,242" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1347" y="145" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">5</text>
-<text x="868" y="60" opacity="0.6" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 112</text>
-<polygon points="890,330 1030,320 1044,527 905,535" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="967" y="432" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">1</text>
-<polygon points="1030,320 1149,311 1162,520 1044,527" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1096" y="423" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">2</text>
-<polygon points="1273,302 1408,292 1418,505 1285,513" fill="none" stroke-width="1" opacity="0.35" style="stroke:rgba(255,255,255,.72)"></polygon>
-<text x="1346" y="407" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="13" style="fill:rgba(255,255,255,.72)">4</text>
-<text x="898" y="320" opacity="0.6" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 113</text>
-<polygon class="parcel" pathLength="1" points="1149,311 1273,302 1285,513 1162,520" fill-opacity="0.16" stroke-width="2.5" stroke-dasharray="1" stroke-linejoin="round" style="fill:var(--gold-l);stroke:var(--gold-l)"></polygon>
-<circle class="pt" cx="1149" cy="311" r="4.5" style="fill:var(--gold-l); animation-delay: 1s"></circle>
-<circle class="pt" cx="1273" cy="302" r="4.5" style="fill:var(--gold-l); animation-delay: 1s"></circle>
-<circle class="pt" cx="1285" cy="513" r="4.5" style="fill:var(--gold-l); animation-delay: 1s"></circle>
-<circle class="pt" cx="1162" cy="520" r="4.5" style="fill:var(--gold-l); animation-delay: 1s"></circle>
-<text x="1217" y="447" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" style="fill:var(--gold-l)">3</text>
-<g class="pin" transform="translate(1217 405)"><path d="M0 0 C-14 -16 -14 -36 0 -36 C14 -36 14 -16 0 0 Z" style="fill:var(--gold-l)"></path><circle cx="0" cy="-24" r="5" style="fill:var(--dark)"></circle></g>
-<g class="pt" style="animation-delay: 1.8s"><rect x="1155" y="337" width="124" height="26" rx="13" fill="#FFFFFF"></rect><text x="1217" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" style="fill:var(--dark)">Sizin parseliniz</text></g>
-</g>
-<g class="plan" transform="translate(800 120)" opacity="0.6"><path d="M0 -22 L7 6 L0 0 L-7 6 Z" style="fill:rgba(255,255,255,.72)"></path><text x="-17" y="22" font-family="Inter, sans-serif" font-size="12" font-weight="600" style="fill:rgba(255,255,255,.72)">Kuzey</text></g>
 <rect class="scan" x="0" y="0" width="1440" height="2" opacity="0.12" style="fill:var(--gold-l)"></rect>
+</svg>
+<svg class="plan" viewBox="600 30 860 540" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" style="position: absolute; top: 0; right: 0; height: 100%; width: 62%; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 38%); mask-image: linear-gradient(to right, transparent 0%, #000 38%)">
+<g>
+<polygon points="1050,40 1223,140 1007,265 833,165" fill="#FFFFFF" fill-opacity="0.035" stroke-opacity="0.45" stroke-width="1.2" style="stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="1252,157 1425,257 1209,382 1036,282" fill="#FFFFFF" fill-opacity="0.035" stroke-opacity="0.45" stroke-width="1.2" style="stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="805,182 978,282 761,407 588,307" fill="#FFFFFF" fill-opacity="0.035" stroke-opacity="0.45" stroke-width="1.2" style="stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="1007,298 1180,398 963,523 790,423" fill="#FFFFFF" fill-opacity="0.035" stroke-opacity="0.45" stroke-width="1.2" style="stroke:rgba(255,255,255,.72)"></polygon>
+<text x="891" y="348" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="11" letter-spacing="4" style="fill:rgba(255,255,255,.72)">YOL</text>
+<text x="906" y="227" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="11" letter-spacing="4" style="fill:rgba(255,255,255,.72)">YOL</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.0s" points="1050,40 1108,73 891,198 833,165" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="971" y="123" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">1</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.1s" points="1108,73 1165,107 949,232 891,198" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1028" y="157" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">2</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.2s" points="1165,107 1223,140 1007,265 949,232" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1086" y="190" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">3</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.4s" points="1252,157 1310,190 1093,315 1036,282" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1173" y="240" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">1</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.5s" points="1310,190 1368,223 1151,348 1093,315" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1230" y="273" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">2</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.6s" points="1368,223 1425,257 1209,382 1151,348" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1288" y="307" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">3</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.7s" points="805,182 891,232 783,294 696,244" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="794" y="242" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">1</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 0.8s" points="696,244 783,294 675,357 588,307" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="685" y="304" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">2</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 1.0s" points="891,232 978,282 870,344 783,294" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="880" y="292" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">3</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 1.1s" points="783,294 870,344 761,407 675,357" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="772" y="354" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">4</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 1.2s" points="1007,298 1180,398 1108,440 935,340" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="1057" y="373" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">1</text>
+<polygon class="dl" pathLength="1" style="stroke:rgba(255,255,255,.72); animation-delay: 1.3s" points="862,382 1036,482 963,523 790,423" fill="none" stroke-opacity="0.38" stroke-width="1"></polygon>
+<text x="913" y="457" text-anchor="middle" opacity="0.5" font-family="Inter, sans-serif" font-size="12" style="fill:rgba(255,255,255,.72)">3</text>
+<polygon points="1050,90 992,123 992,97 1050,64" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="963,107 992,123 992,97 963,81" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1021,47 1050,64 992,97 963,81" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="1101,136 1043,169 1043,149 1101,116" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1014,153 1043,169 1043,149 1014,133" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1072,99 1101,116 1043,149 1014,133" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="1252,207 1209,232 1209,202 1252,177" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1180,215 1209,232 1209,202 1180,185" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1223,160 1252,177 1209,202 1180,185" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="1288,278 1230,311 1230,287 1288,254" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1187,286 1230,311 1230,287 1187,262" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="1245,229 1288,254 1230,287 1187,262" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="841,236 797,261 797,243 841,218" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="761,240 797,261 797,243 761,222" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="805,197 841,218 797,243 761,222" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="819,340 776,365 776,343 819,318" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="740,344 776,365 776,343 740,322" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="783,297 819,318 776,343 740,322" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<polygon points="920,432 884,453 884,437 920,416" fill-opacity="0.06" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="841,428 884,453 884,437 841,412" fill-opacity="0.09000000000000001" stroke-opacity="0.3" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon><polygon points="877,391 920,416 884,437 841,412" fill-opacity="0.13999999999999999" stroke-opacity="0.35" style="fill:rgba(255,255,255,.72);stroke:rgba(255,255,255,.72)"></polygon>
+<text x="1050" y="30" text-anchor="middle" opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 110</text>
+<text x="1252" y="147" text-anchor="middle" opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 111</text>
+<text x="805" y="172" text-anchor="middle" opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 112</text>
+<text x="1007" y="288" text-anchor="middle" opacity="0.65" font-family="Inter, sans-serif" font-size="11" font-weight="600" letter-spacing="2" style="fill:rgba(255,255,255,.72)">ADA 113</text>
+<polygon class="parcel" pathLength="1" points="935,340 1108,440 1036,482 862,382" fill="none" stroke-width="2" stroke-dasharray="1" stroke-linejoin="round" style="stroke:var(--gold-l)"></polygon>
+<g class="rise">
+<polygon points="1108,440 1036,482 1036,460 1108,418" fill-opacity="0.35" stroke-width="1.5" stroke-linejoin="round" style="fill:var(--gold-l);stroke:var(--gold-l)"></polygon>
+<polygon points="862,382 1036,482 1036,460 862,360" fill-opacity="0.5" stroke-width="1.5" stroke-linejoin="round" style="fill:var(--gold-l);stroke:var(--gold-l)"></polygon>
+<polygon points="935,318 1108,418 1036,460 862,360" fill-opacity="0.28" stroke-width="2.2" stroke-linejoin="round" style="fill:var(--gold-l);stroke:var(--gold-l)"></polygon>
+<circle cx="935" cy="318" r="4" style="fill:var(--gold-l)"></circle>
+<circle cx="1108" cy="418" r="4" style="fill:var(--gold-l)"></circle>
+<circle cx="1036" cy="460" r="4" style="fill:var(--gold-l)"></circle>
+<circle cx="862" cy="360" r="4" style="fill:var(--gold-l)"></circle>
+<text x="985" y="394" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="13" font-weight="700">2</text>
+</g>
+<g class="pin" transform="translate(985 377)"><path d="M0 0 C-14 -16 -14 -36 0 -36 C14 -36 14 -16 0 0 Z" style="fill:var(--gold-l)"></path><circle cx="0" cy="-24" r="5" style="fill:var(--dark)"></circle></g>
+<g class="pt" style="animation-delay: 2.6s"><rect x="921" y="307" width="128" height="26" rx="13" fill="#FFFFFF"></rect><text x="985" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" style="fill:var(--dark)">Sizin parseliniz</text></g>
+</g>
+<g transform="translate(1370 70)" opacity="0.6"><path d="M0 -22 L7 6 L0 0 L-7 6 Z" style="fill:rgba(255,255,255,.72)"></path><text x="-17" y="22" font-family="Inter, sans-serif" font-size="12" font-weight="600" style="fill:rgba(255,255,255,.72)">Kuzey</text></g>
 </svg>
 <div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 88px 24px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
@@ -229,7 +259,7 @@ h3{font-weight:700}
 
 <footer style="background: var(--dark-d); color: rgba(255,255,255,.72)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.7">
-<div><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke-width="2.2" style="stroke:var(--gold-l)"></circle><path d="M20 1.5 V8 M20 32 V38.5 M1.5 20 H8 M32 20 H38.5" stroke-width="2.2" stroke-linecap="round" style="stroke:var(--gold-l)"></path><polygon points="13,14.5 25.5,12 28,25 15,28" fill-opacity="0.22" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" style="fill:var(--gold-l)"></polygon><circle cx="25.5" cy="12" r="2.6" style="fill:var(--gold-l)"></circle></svg><p style="margin: 8px 0 0; font-size: 22px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px">TRC</p><p style="margin: 0 0 8px; font-size: 11px; letter-spacing: 2.5px">HARİTA MÜHENDİSLİK</p><p style="margin: 0; font-weight: 300">Malatya'da harita ve kadastro işleri: ölçümden tescile, tek elden.</p></div>
+<div><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="12.5" y="4" width="15" height="13" rx="2.5" fill="none" stroke-width="2.2" style="stroke:var(--gold-l)"></rect><circle cx="20" cy="10.5" r="3.4" fill="none" stroke="#FFFFFF" stroke-width="2"></circle><path d="M23.4 10.5 H30" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path><path d="M14 20 H26" stroke-width="2.4" stroke-linecap="round" style="stroke:var(--gold-l)"></path><path d="M20 20 L10.5 37 M20 20 L29.5 37 M20 20 V37" stroke-width="2.2" stroke-linecap="round" style="stroke:var(--gold-l)"></path></svg><p style="margin: 8px 0 0; font-size: 22px; font-weight: 800; color: #FFFFFF; letter-spacing: 1px">TRC</p><p style="margin: 0 0 8px; font-size: 11px; letter-spacing: 2.5px">HARİTA MÜHENDİSLİK</p><p style="margin: 0; font-weight: 300">Malatya'da harita ve kadastro işleri: ölçümden tescile, tek elden.</p></div>
 <div><p style="margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: var(--gold-l)">ADRES 1</p><p style="margin: 0; font-weight: 300">Hoca Ahmet Yesevi Mah. Suffe Sok. No:2A<br>Yeşilyurt / Malatya</p></div>
 <div><p style="margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: var(--gold-l)">ADRES 2 · BÜRO</p><p style="margin: 0; font-weight: 300">Fırat Mah. İnderesi Cad. No:31<br>44320 Malatya</p></div>
 <div><p style="margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; color: var(--gold-l)">İLETİŞİM</p><p style="margin: 0; font-weight: 300"><a href="tel:+905446443634" style="color: #FFFFFF">0544 644 36 34</a><br><a href="mailto:trcharita@gmail.com" style="color: #FFFFFF">trcharita@gmail.com</a><br>Her gün 08:30 – 18:00</p></div>

@@ -40,11 +40,27 @@ h2{font-weight:800}
 h3{font-weight:700}
 .hero-legend{display:block}
 @media (max-width:1180px){
-.hero-ic{padding:56px 24px 28px!important;gap:28px!important}
-.hero-yer{flex:1 1 100%!important;min-height:0!important;height:min(66vw,520px)}
-.plan{top:auto!important;bottom:28px;left:0;width:100%!important;height:min(66vw,520px)!important;-webkit-mask-image:none!important;mask-image:none!important}
+.hero-ic{padding:40px 24px 16px!important;gap:20px!important}
+.hero-yer{flex:1 1 100%!important;min-height:0!important;height:min(34vw,260px)}
+.plan{top:auto!important;bottom:0;left:auto;right:0;width:100%!important;height:min(56vw,440px)!important;opacity:.5;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 30%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 30%)!important}
+.zemin{inset:auto 0 0 0!important;height:auto!important;opacity:.6}
 }
-@media (max-width:700px){.hero-yer,.plan{height:78vw!important}}
+@media (max-width:640px){
+.hero-ic h1{font-size:30px!important}
+.ust-yazi{font-size:12px!important;letter-spacing:1.5px!important}
+.hero-p{font-size:15px!important;line-height:1.55!important}
+.hero-ic .btn{min-height:44px;font-size:15px;padding:0 18px}
+.acilir{cursor:pointer;position:relative;padding-right:44px!important}
+.acilir::after{content:"+";position:absolute;right:16px;top:50%;margin-top:-14px;font:500 24px/28px Inter,sans-serif;color:var(--acc-t)}
+.acilir.acik::after{content:"\2212"}
+.acilir:not(.acik) .gizle{display:none}
+.adimlar{gap:10px!important}
+.adimlar>div{flex-direction:row!important;flex-wrap:wrap;align-items:baseline;gap:4px 12px!important;padding:14px 44px 14px 16px!important}
+.adimlar>div>p:first-child{font-size:20px!important}
+.adimlar>div>p:last-child{flex-basis:100%}
+#belgeler .acilir{padding:16px 44px 16px 16px!important}
+#belgeler h3{font-size:18px!important}
+}
 @media (max-width:640px){
 .ust{padding:12px 16px!important;gap:10px!important}
 .ust nav{width:100%;flex-wrap:nowrap!important;justify-content:space-between;gap:8px!important;font-size:14px!important;overflow-x:auto}
@@ -95,7 +111,7 @@ h3{font-weight:700}
 </header>
 
 <section id="top" style="background: linear-gradient(160deg, var(--hA), var(--hB) 55%, var(--hC)); color: #FFFFFF; position: relative; overflow: hidden">
-<svg viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<svg class="zemin" viewBox="0 0 1440 560" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
 <defs><linearGradient id="fadeLg" x1="0" x2="1"><stop offset="0.38" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="0.62" stop-color="#FFFFFF" stop-opacity="1"></stop></linearGradient><mask id="fadeL"><rect width="1440" height="560" fill="url(#fadeLg)"></rect></mask><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0 H0 V48" fill="none" stroke-width="0.6" style="stroke:rgba(255,255,255,.72)"></path></pattern><radialGradient id="beam" cx="0" cy="0.5" r="1"><stop offset="0" stop-opacity="0.35" style="stop-color:var(--gold-l)"></stop><stop offset="1" stop-opacity="0" style="stop-color:var(--gold-l)"></stop></radialGradient></defs>
 <rect width="1440" height="560" fill="url(#grid)" opacity="0.08"></rect>
 <g fill="none" stroke-width="1.2" opacity="0.28" style="stroke:rgba(255,255,255,.72)">
@@ -176,9 +192,9 @@ h3{font-weight:700}
 </svg>
 <div class="hero-ic" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 110px 32px 120px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 0 1 470px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 14px; letter-spacing: 2px; color: var(--gold-l); font-weight: 600">MALATYA · HARİTA VE KADASTRO</p>
+<p class="ust-yazi" style="margin: 0; font-size: 14px; letter-spacing: 2px; color: var(--gold-l); font-weight: 600">MALATYA · HARİTA VE KADASTRO</p>
 <h1 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 700">Sınırınız net,<br>tapunuz sağlam.</h1>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.84); max-width: 470px">Aplikasyondan ifraz ve tevhide, halihazır haritadan cins değişikliğine kadar tüm harita ve kadastro işlerinizi tek büroda, ölçüden tapuya kadar takip ediyoruz.</p>
+<p class="hero-p" style="margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.84); max-width: 470px">Aplikasyondan ifraz ve tevhide, halihazır haritadan cins değişikliğine kadar tüm harita ve kadastro işlerinizi tek büroda, ölçüden tapuya kadar takip ediyoruz.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a class="btn" href="tel:+905446443634" style="background: var(--brass); color: var(--dark-d)">Hemen arayın</a>
 <a class="btn" href="https://wa.me/905446443634" style="background: var(--cream); color: var(--dark)">WhatsApp'tan yazın</a>
@@ -219,7 +235,7 @@ h3{font-weight:700}
 <section id="surec" style="background: var(--cream); border-top: 1px solid rgba(20,24,29,0.12)"><div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px" class="bolum">
 <p style="margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: var(--acc-t); font-weight: 600">İŞ AKIŞIMIZ</p>
 <h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.15; color: var(--dark)">Bir dosyanın bizdeki yolculuğu</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
+<div class="adimlar" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
 <div style="background: rgba(20,24,29,0.05); border-top: 3px solid #c9a45c; border-radius: 10px; padding: 20px 18px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 30px; font-weight: 700; color: var(--acc-t)">01</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Ön görüşme</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Ada-parsel ya da tapu bilgisiyle işin kapsamını, gereken belgeleri ve takvimi netleştiririz.</p></div>
 <div style="background: rgba(20,24,29,0.05); border-top: 3px solid #c9a45c; border-radius: 10px; padding: 20px 18px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 30px; font-weight: 700; color: var(--acc-t)">02</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Ön araştırma</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Parselin kadastro ve tapu kayıtlarını, belediyedeki imar durumunu inceleriz.</p></div>
 <div style="background: rgba(20,24,29,0.05); border-top: 3px solid #c9a45c; border-radius: 10px; padding: 20px 18px; display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-size: 30px; font-weight: 700; color: var(--acc-t)">03</p><h3 style="margin: 0; font-size: 19px; color: var(--dark)">Arazi ölçümü</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--mute)">Belirlenen gün sahaya çıkar, ölçümü yapar, gerekirse sınır noktalarını yerinde işaretleriz.</p></div>
@@ -296,6 +312,13 @@ h3{font-weight:700}
 </footer>
 </div>
 <script>
+(function(){var mq=window.matchMedia('(max-width:640px)');var L=[];
+function ekle(el,gz){el.classList.add('acilir');gz.forEach(function(g){g.classList.add('gizle')});L.push(el);el.addEventListener('click',function(e){if(e.target.closest('a'))return;var a=el.classList.toggle('acik');el.setAttribute('aria-expanded',a)});el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}})}
+document.querySelectorAll('#hizmetler .kalem').forEach(function(k){ekle(k,[].slice.call(k.querySelectorAll('p+p')))});
+document.querySelectorAll('.adimlar>div').forEach(function(k){var ps=k.querySelectorAll('p');ekle(k,[ps[ps.length-1]])});
+document.querySelectorAll('#belgeler .bolum>div:last-child>div').forEach(function(k){ekle(k,[].slice.call(k.querySelectorAll('p')))});
+function rol(){L.forEach(function(el){if(mq.matches){el.setAttribute('role','button');el.setAttribute('tabindex','0');el.setAttribute('aria-expanded',el.classList.contains('acik'))}else{el.removeAttribute('role');el.removeAttribute('tabindex');el.removeAttribute('aria-expanded')}})}
+rol();if(mq.addEventListener)mq.addEventListener('change',rol);})();
 (function(){var pl=document.querySelector('.plan');if(!pl)return;var mq=window.matchMedia('(max-width:700px)');function ayar(){pl.setAttribute('viewBox',mq.matches?'700 20 640 500':'610 10 840 560');pl.setAttribute('preserveAspectRatio',mq.matches?'xMidYMid meet':'xMaxYMid meet');}ayar();if(mq.addEventListener)mq.addEventListener('change',ayar);else mq.addListener(ayar);})();
 (function(){var f=document.getElementById('talep');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var t='Merhaba, ben '+(d.get('ad')||'')+'. '+d.get('islem')+' işlemi için bilgi almak istiyorum.'+(d.get('parsel')?' Ada/parsel: '+d.get('parsel')+'.':'');window.open('https://wa.me/905446443634?text='+encodeURIComponent(t),'_blank')});})();
 </script>
